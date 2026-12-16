@@ -1,0 +1,27 @@
+# Local credentials
+.env*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*service-account*.json
+.secrets/
+
+# Documents and generated indexes
+data/
+*.pdf
+faiss_pdf_index/
+chroma_google_pdf_db/
+*.faiss
+*.pkl
+
+# Python and notebook state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log
+*.zip
